@@ -1,0 +1,65 @@
+{
+  "version": "1.0.0",
+  "corpora": [
+    "hplt",
+    "opensubtitles",
+    "ottoman",
+    "trwiki"
+  ],
+  "zeyrek_version": "1.1.0",
+  "sources": {
+    "hplt:10_1": {
+      "corpus_id": "hplt",
+      "url": "https://data.hplt-project.org/three/sorted/tur_Latn/10_1.jsonl.zst",
+      "sha256": "9918231ed257d0a3c75ea377afc4b7940f7702c329a436bd775ec7528a794a2d",
+      "bytes": 1626369881
+    },
+    "hplt:8_4": {
+      "corpus_id": "hplt",
+      "url": "https://data.hplt-project.org/three/sorted/tur_Latn/8_4.jsonl.zst",
+      "sha256": "dcec9173411b92fb5667ada0d31d4de136375fc9418589e0c457c62fb20c397e",
+      "bytes": 1884822333
+    },
+    "opensubtitles:opensubtitles": {
+      "corpus_id": "opensubtitles",
+      "url": "https://object.pouta.csc.fi/OPUS-OpenSubtitles/v2024/mono/tr.txt.gz",
+      "sha256": "dc6c0e4292ac69add2d6abc65455732fa7865cf17c1bf4900559a8c58f681692",
+      "bytes": 2300041731
+    },
+    "ottoman:ottoman": {
+      "corpus_id": "ottoman",
+      "url": "https://huggingface.co/datasets/BUCOLIN/OTC-Corpus/tree/c8a8e82c6fc46aaadde130f4e39d0cb6488268e8",
+      "sha256": "5cc6f5f9bc3eca6e833f6dd1e0183f83971e75f3d9d7e0040c90943593dab244",
+      "bytes": 31240832
+    },
+    "trwiki:trwiki": {
+      "corpus_id": "trwiki",
+      "url": "https://dumps.wikimedia.org/trwiki/20261201/trwiki-20261201-pages-articles.xml.bz2",
+      "sha256": "85188f31fed9dfd65d60dffd4c4acf8655c6a70377b523f6af197bd33795ac54",
+      "bytes": 1074869537
+    }
+  },
+  "table_counts": {
+    "corpora": 4,
+    "surface_counts": 7262401,
+    "casing_variants": 1765884,
+    "disambiguated_readings": 7551434,
+    "lemma_counts": 1151903,
+    "known_phrases": 111405,
+    "known_phrase_forms": 1050740,
+    "open_ngrams": 46882275,
+    "combined_ranks": 41465369
+  },
+  "assets": [
+    {
+      "file": "turkish-corpus-stats-v1-core.sqlite.zst",
+      "bytes": 1812118412,
+      "sha256": "8cea0e31e8b2a126dc8f265b1e4ae5ab0dcd065a1f6b12e7fb42c89fc7884483"
+    },
+    {
+      "file": "turkish-corpus-stats-v1-ngrams.sqlite.zst",
+      "bytes": 765297391,
+      "sha256": "dc2a78d73f51c1607be162ddb69bc65ecac9a06e887329257959b49d9ff8d0fa"
+    }
+  ]
+}
